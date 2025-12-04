@@ -1,0 +1,17 @@
+# Ignora le cartelle di compilazione
+__pycache__/
+dist/
+build/
+*.spec
+
+# Ignora l'ambiente virtuale (pesantissimo!)
+venv/
+.env
+ScreenSift/
+
+# Ignora i file compilati e gli installer
+*.exe
+*.iss
+
+# Ignora file temporanei o log
+*.log
